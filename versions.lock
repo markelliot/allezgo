@@ -2,29 +2,29 @@
 
 com.auth0:java-jwt:4.6.2 (3 constraints: d92458d4)
 
-com.fasterxml.jackson:jackson-bom:2.23.0 (8 constraints: 7b9e6fee)
+com.fasterxml.jackson:jackson-bom:2.23.0 (8 constraints: 759ed1ed)
 
-com.fasterxml.jackson.core:jackson-annotations:2.23 (7 constraints: 0f71bdeb)
+com.fasterxml.jackson.core:jackson-annotations:2.23 (7 constraints: 1171f1eb)
 
-com.fasterxml.jackson.core:jackson-core:2.23.0 (9 constraints: b6a40639)
+com.fasterxml.jackson.core:jackson-core:2.23.0 (9 constraints: b0a46838)
 
-com.fasterxml.jackson.core:jackson-databind:2.23.0 (9 constraints: 6897feed)
+com.fasterxml.jackson.core:jackson-databind:2.23.0 (9 constraints: 629760ed)
 
-com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.23.0 (4 constraints: 1634c4ba)
+com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.23.0 (4 constraints: 103426ba)
 
-com.fasterxml.jackson.datatype:jackson-datatype-guava:2.23.0 (4 constraints: 1634c4ba)
+com.fasterxml.jackson.datatype:jackson-datatype-guava:2.23.0 (4 constraints: 103426ba)
 
-com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.23.0 (4 constraints: 1634c4ba)
+com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.23.0 (4 constraints: 103426ba)
 
-com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.23.0 (4 constraints: 1634c4ba)
+com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.23.0 (4 constraints: 103426ba)
 
 com.github.ben-manes.caffeine:caffeine:3.3.1 (3 constraints: ca246ad1)
 
-com.google.errorprone:error_prone_annotations:2.50.0 (4 constraints: 963aaa04)
+com.google.errorprone:error_prone_annotations:2.52.0 (4 constraints: 9c3adc05)
 
 com.google.guava:failureaccess:1.0.3 (3 constraints: d1294d16)
 
-com.google.guava:guava:33.7.2-jre (4 constraints: 6c41973b)
+com.google.guava:guava:33.8.0-jre (4 constraints: 6a41593b)
 
 com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava (3 constraints: c65279e4)
 
@@ -32,23 +32,23 @@ com.google.j2objc:j2objc-annotations:3.1 (3 constraints: b728804e)
 
 com.jakewharton.nopen:nopen-annotations:1.0.1 (5 constraints: 34455f35)
 
-com.markelliot.barista:barista:0.153.0 (1 constraints: 6b05a540)
+com.markelliot.barista:barista:0.159.0 (1 constraints: 7105b740)
 
-com.markelliot.barista:barista-annotations:0.153.0 (1 constraints: 6b05a540)
+com.markelliot.barista:barista-annotations:0.159.0 (1 constraints: 7105b740)
 
-com.markelliot.barista.tracing:barista-tracing:0.156.0 (3 constraints: f125f284)
+com.markelliot.barista.tracing:barista-tracing:0.156.0 (3 constraints: f925de85)
 
-com.markelliot.result:result:0.160.0 (3 constraints: f225bf83)
+com.markelliot.result:result:0.160.0 (3 constraints: ea25d582)
 
-io.smallrye.common:smallrye-common-annotation:2.20.0 (3 constraints: 0a2ecc75)
+io.smallrye.common:smallrye-common-annotation:2.14.0 (3 constraints: 132e7677)
 
-io.smallrye.common:smallrye-common-constraint:2.20.0 (6 constraints: fd6159bd)
+io.smallrye.common:smallrye-common-constraint:2.14.0 (6 constraints: 096212c4)
 
-io.smallrye.common:smallrye-common-cpu:2.20.0 (4 constraints: ba3c415e)
+io.smallrye.common:smallrye-common-cpu:2.14.0 (4 constraints: c33c6561)
 
 io.smallrye.common:smallrye-common-expression:2.4.0 (3 constraints: 702e7266)
 
-io.smallrye.common:smallrye-common-function:2.20.0 (4 constraints: a341bda1)
+io.smallrye.common:smallrye-common-function:2.14.0 (4 constraints: ac41aba4)
 
 io.smallrye.common:smallrye-common-net:2.4.0 (3 constraints: 702e7266)
 
@@ -68,9 +68,9 @@ org.apache.logging.log4j:log4j-slf4j2-impl:2.26.1 (2 constraints: 2a20bf0e)
 
 org.immutables:value:2.12.3 (1 constraints: 3a05383b)
 
-org.jboss.logging:jboss-logging:3.6.3.Final (9 constraints: c2a70f85)
+org.jboss.logging:jboss-logging:3.6.2.Final (9 constraints: bea76481)
 
-org.jboss.threads:jboss-threads:3.10.1 (4 constraints: 65384ebe)
+org.jboss.threads:jboss-threads:3.9.2 (4 constraints: 17380973)
 
 org.jboss.xnio:xnio-api:3.8.16.Final (4 constraints: 3e3f5a7f)
 
